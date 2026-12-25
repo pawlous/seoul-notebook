@@ -116,28 +116,6 @@
     ]
   },
   {
-    "id": "2026-12-26-hongdae",
-    "day": "2026-12-26",
-    "period": "下午",
-    "name": "弘大",
-    "region": "弘大",
-    "category": "Shopping",
-    "hint": "到弘大逛逛，在 TREMOR Coffee Works 喝咖啡，豚壽百可以吃豬肉湯飯。",
-    "notes": "",
-    "mapLinks": [
-      {
-        "label": "TREMOR Coffee Works",
-        "url": "https://map.naver.com/p/search/TREMOR%20Coffee%20Works%20%ED%99%8D%EB%8C%80",
-        "category": "咖啡"
-      },
-      {
-        "label": "豚壽百 弘大直營店",
-        "url": "https://map.naver.com/p/search/%EB%8F%88%EC%88%98%EB%B0%B1%20%ED%99%8D%EB%8C%80%EC%A7%81%EC%98%81%EC%A0%90",
-        "category": "餐廳"
-      }
-    ]
-  },
-  {
     "id": "2026-12-26-sancheong",
     "day": "2026-12-26",
     "time": "17:00",
@@ -335,6 +313,28 @@
         "label": "Cashmere Coffee",
         "url": "https://map.naver.com/p/search/%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4%EC%BB%A4%ED%94%BC%20%EC%88%98%ED%91%9C%EB%A1%9C6%EA%B8%B8",
         "category": "咖啡"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-hongdae",
+    "day": "2026-12-29",
+    "period": "下午",
+    "name": "弘大",
+    "region": "弘大",
+    "category": "Shopping",
+    "hint": "逛完明洞到弘大，在 TREMOR Coffee Works 喝咖啡，豚壽百可以吃豬肉湯飯，再從弘大入口站搭機場鐵路去仁川機場。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "TREMOR Coffee Works",
+        "url": "https://map.naver.com/p/search/TREMOR%20Coffee%20Works%20%ED%99%8D%EB%8C%80",
+        "category": "咖啡"
+      },
+      {
+        "label": "豚壽百 弘大直營店",
+        "url": "https://map.naver.com/p/search/%EB%8F%88%EC%88%98%EB%B0%B1%20%ED%99%8D%EB%8C%80%EC%A7%81%EC%98%81%EC%A0%90",
+        "category": "餐廳"
       }
     ]
   },
