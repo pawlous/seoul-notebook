@@ -2,7 +2,7 @@
   {
     "id": "2026-12-26-airport-transfer",
     "day": "2026-12-26",
-    "time": "04:00",
+    "time": "04:45",
     "period": "上午",
     "name": "機場接送",
     "region": "桃園",
@@ -47,7 +47,8 @@
     "mapLinks": [
       {
         "label": "Hotel The Botanik Sewoon",
-        "url": "https://map.naver.com/p/entry/place/1010407203"
+        "url": "https://map.naver.com/p/entry/place/1010407203",
+        "category": "住宿"
       }
     ]
   },
@@ -64,7 +65,8 @@
     "mapLinks": [
       {
         "label": "박만배아리랑보쌈 을지로점",
-        "url": "https://map.naver.com/p/entry/place/2029131259"
+        "url": "https://map.naver.com/p/entry/place/2029131259",
+        "category": "餐廳"
       }
     ]
   },
@@ -93,23 +95,57 @@
     "name": "明洞",
     "region": "明洞",
     "category": "Shopping",
-    "hint": "逛 ILKW Seoul Showroom 和 ZEUS Glasses。",
+    "hint": "先到大使館換錢所換韓元，再逛 ILKW Seoul Showroom 和 ZEUS Glasses。",
     "notes": "",
     "mapLinks": [
       {
+        "label": "大使館換錢所",
+        "url": "https://map.naver.com/p/search/%EB%8C%80%EC%82%AC%EA%B4%80%ED%99%98%EC%A0%84%EC%86%8C",
+        "category": "換錢所"
+      },
+      {
         "label": "ILKW Seoul Showroom",
-        "url": "https://map.naver.com/p/entry/place/1478015536"
+        "url": "https://map.naver.com/p/entry/place/1478015536",
+        "category": "服飾選物"
       },
       {
         "label": "ZEUS Glasses",
-        "url": "https://map.naver.com/p/entry/place/31506148"
+        "url": "https://map.naver.com/p/entry/place/31506148",
+        "category": "眼鏡"
+      },
+      {
+        "label": "Cashmere Coffee",
+        "url": "https://map.naver.com/p/search/%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4%EC%BB%A4%ED%94%BC%20%EC%88%98%ED%91%9C%EB%A1%9C6%EA%B8%B8",
+        "category": "咖啡"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-hongdae",
+    "day": "2026-12-26",
+    "period": "下午",
+    "name": "弘大",
+    "region": "弘大",
+    "category": "Shopping",
+    "hint": "到弘大逛逛，在 TREMOR Coffee Works 喝咖啡，豚壽百可以吃豬肉湯飯。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "TREMOR Coffee Works",
+        "url": "https://map.naver.com/p/search/TREMOR%20Coffee%20Works%20%ED%99%8D%EB%8C%80",
+        "category": "咖啡"
+      },
+      {
+        "label": "豚壽百 弘大直營店",
+        "url": "https://map.naver.com/p/search/%EB%8F%88%EC%88%98%EB%B0%B1%20%ED%99%8D%EB%8C%80%EC%A7%81%EC%98%81%EC%A0%90",
+        "category": "餐廳"
       }
     ]
   },
   {
     "id": "2026-12-26-sancheong",
     "day": "2026-12-26",
-    "time": "18:00",
+    "time": "17:00",
     "period": "晚餐",
     "name": "晚餐 · 山清炭火燒肉（乙支路）",
     "region": "乙支路",
@@ -119,7 +155,8 @@
     "mapLinks": [
       {
         "label": "山清炭火燒肉（乙支路本店）",
-        "url": "https://map.naver.com/p/entry/place/1850187827"
+        "url": "https://map.naver.com/p/entry/place/1850187827",
+        "category": "餐廳"
       }
     ]
   },
@@ -135,11 +172,13 @@
     "mapLinks": [
       {
         "label": "AVEK CHERI",
-        "url": "https://map.naver.com/p/entry/place/1250468705"
+        "url": "https://map.naver.com/p/entry/place/1250468705",
+        "category": "早午餐"
       },
       {
         "label": "sobb",
-        "url": "https://map.naver.com/p/entry/place/2088700077"
+        "url": "https://map.naver.com/p/entry/place/2088700077",
+        "category": "麵包・早午餐"
       }
     ]
   },
@@ -155,11 +194,23 @@
     "mapLinks": [
       {
         "label": "LE17SEPTEMBRE",
-        "url": "https://map.naver.com/p/entry/place/2067565809"
+        "url": "https://map.naver.com/p/entry/place/2067565809",
+        "category": "服飾"
       },
       {
         "label": "RECTO",
-        "url": "https://map.naver.com/p/entry/place/1381177145"
+        "url": "https://map.naver.com/p/entry/place/1381177145",
+        "category": "服飾"
+      },
+      {
+        "label": "Sanctum 생텀",
+        "url": "https://map.naver.com/p/search/%EC%83%9D%ED%85%80%20%ED%95%9C%EB%82%A8",
+        "category": "選物店"
+      },
+      {
+        "label": "GML seoul",
+        "url": "https://map.naver.com/p/search/GML%20%ED%95%9C%EB%82%A8%EB%8C%80%EB%A1%9C27%EA%B0%80%EA%B8%B8",
+        "category": "咖啡"
       }
     ]
   },
@@ -175,7 +226,8 @@
     "mapLinks": [
       {
         "label": "Unpage 언페이지",
-        "url": "https://map.naver.com/p/entry/place/2053576180"
+        "url": "https://map.naver.com/p/entry/place/2053576180",
+        "category": "咖啡"
       }
     ]
   },
@@ -186,24 +238,48 @@
     "name": "聖水洞",
     "region": "聖水洞",
     "category": "Shopping",
-    "hint": "挑幾間家居選物與服飾店，依停留時間調整。",
+    "hint": "挑幾間家居選物與服飾店，逛累了到 LowKey 喝咖啡，依停留時間調整。",
     "notes": "",
     "mapLinks": [
       {
         "label": "Pola at Home",
-        "url": "https://map.naver.com/p/entry/place/38552237"
+        "url": "https://map.naver.com/p/entry/place/38552237",
+        "category": "生活雜貨"
       },
       {
         "label": "29CM HOME",
-        "url": "https://map.naver.com/p/entry/place/2099852328"
+        "url": "https://map.naver.com/p/entry/place/2099852328",
+        "category": "生活雜貨"
       },
       {
         "label": "MUSINSA EMPTY SEONGSU",
-        "url": "https://map.naver.com/p/entry/place/1745323187"
+        "url": "https://map.naver.com/p/entry/place/1745323187",
+        "category": "服飾選物"
       },
       {
         "label": "Point of View",
-        "url": "https://map.naver.com/p/entry/place/1160844669"
+        "url": "https://map.naver.com/p/entry/place/1160844669",
+        "category": "文具・生活雜貨"
+      },
+      {
+        "label": "LowKey Seongsu",
+        "url": "https://map.naver.com/p/entry/place/1393890643",
+        "category": "咖啡"
+      },
+      {
+        "label": "Brewing Ceremony",
+        "url": "https://map.naver.com/p/search/%EB%B8%8C%EB%A3%A8%EC%9E%89%EC%84%B8%EB%A0%88%EB%AA%A8%EB%8B%88%20%EC%84%B1%EC%88%98",
+        "category": "咖啡"
+      },
+      {
+        "label": "Recovery Coffee Bar",
+        "url": "https://map.naver.com/p/search/%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%BB%A4%ED%94%BC%EB%B0%94%20%EC%84%B1%EC%88%98",
+        "category": "咖啡"
+      },
+      {
+        "label": "Mesh Coffee",
+        "url": "https://map.naver.com/p/search/%EB%A9%94%EC%89%AC%EC%BB%A4%ED%94%BC%20%EC%84%B1%EC%88%98",
+        "category": "咖啡"
       }
     ]
   },
@@ -219,7 +295,8 @@
     "mapLinks": [
       {
         "label": "외가집",
-        "url": "https://map.naver.com/p/entry/place/18794472"
+        "url": "https://map.naver.com/p/entry/place/18794472",
+        "category": "餐廳"
       }
     ]
   },
@@ -227,17 +304,12 @@
     "id": "2026-12-28-lowkey",
     "day": "2026-12-28",
     "period": "下午",
-    "name": "LowKey Seongsu 로우키 성수점",
-    "region": "聖水洞",
-    "category": "Cafe",
-    "hint": "在聖水洞逛街途中喝杯咖啡。",
+    "name": "狎鷗亭・江南區",
+    "region": "狎鷗亭・江南",
+    "category": "Shopping",
+    "hint": "下午移動到狎鷗亭與江南區逛街。",
     "notes": "",
-    "mapLinks": [
-      {
-        "label": "LowKey Seongsu",
-        "url": "https://map.naver.com/p/entry/place/1393890643"
-      }
-    ]
+    "mapLinks": []
   },
   {
     "id": "2026-12-29-br159",

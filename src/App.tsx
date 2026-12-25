@@ -109,10 +109,10 @@ function Home({user}:{user:User|null}){
                              <>
                                <span className="map-provider">Naver Map</span>
                                <ul className="map-links">
-                                 {item.mapLinks.map(({ label, url }) => (
+                                 {item.mapLinks.map(({ label, url, category }) => (
                                    <li key={url}>
-                                     <a className="map-link" href={url} target="_blank" rel="noopener noreferrer" aria-label={`${label}（Naver Map）`}>
-                                       <MapPin size={14} strokeWidth={1.75} aria-hidden="true"/>{label}
+                                     <a className="map-link" href={url} target="_blank" rel="noopener noreferrer" aria-label={`${category ? `${category}：` : ""}${label}（Naver Map）`}>
+                                       <MapPin size={14} strokeWidth={1.75} aria-hidden="true"/>{category && <span className="map-category" aria-hidden="true">{category}</span>}{label}
                                      </a>
                                    </li>
                                  ))}
