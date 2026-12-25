@@ -47,7 +47,7 @@ const december = {
   storageKey: "seoul-notebook-2026-december-notes-v1",
   otherTrip: { href: "?trip=october", label: "10 月行程" },
   days: [
-    { date: "2026-12-26", weekday: "週六", title: "抵達首爾，乙支路、明洞與弘大" },
+    { date: "2026-12-26", weekday: "週六", title: "抵達首爾，乙支路、漢南洞與弘大" },
     { date: "2026-12-27", weekday: "週日", title: "早餐、漢南洞與 Unpage" },
     { date: "2026-12-28", weekday: "週一", title: "聖水洞、狎鷗亭與江南" },
     { date: "2026-12-29", weekday: "週二", title: "仁川出發，飛回桃園" },
