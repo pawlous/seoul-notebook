@@ -69,6 +69,23 @@
     ]
   },
   {
+    "id": "2026-12-26-lin-avenue",
+    "day": "2026-12-26",
+    "time": "14:00",
+    "period": "下午",
+    "name": "Lin Avenue 乙支路旗艦店",
+    "region": "乙支路",
+    "category": "Shopping",
+    "hint": "試戴門市限定款帽子，喝杯咖啡再去明洞。從乙支路三街站 2 號出口步行約 1 分鐘。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "린에비뉴 을지로 플래그십 스토어",
+        "url": "https://map.naver.com/p/search/린에비뉴%20을지로"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-myeongdong",
     "day": "2026-12-26",
     "time": "15:00",
