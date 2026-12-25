@@ -88,35 +88,30 @@
     ]
   },
   {
-    "id": "2026-12-26-myeongdong",
+    "id": "2026-12-26-hannam",
     "day": "2026-12-26",
     "time": "15:00",
     "period": "下午",
     "name": "漢南洞",
     "region": "漢南洞",
     "category": "Shopping",
-    "hint": "先到大使館換錢所換韓元，再逛 ILKW Seoul Showroom 和 ZEUS Glasses。",
+    "hint": "在 Anthracite 喝咖啡，逛 COMME des GARÇONS 漢南與現代卡音樂圖書館。",
     "notes": "",
     "mapLinks": [
       {
-        "label": "大使館換錢所",
-        "url": "https://map.naver.com/p/search/%EB%8C%80%EC%82%AC%EA%B4%80%ED%99%98%EC%A0%84%EC%86%8C",
-        "category": "換錢所"
-      },
-      {
-        "label": "ILKW Seoul Showroom",
-        "url": "https://map.naver.com/p/entry/place/1478015536",
-        "category": "服飾選物"
-      },
-      {
-        "label": "ZEUS Glasses",
-        "url": "https://map.naver.com/p/entry/place/31506148",
-        "category": "眼鏡"
-      },
-      {
-        "label": "Cashmere Coffee",
-        "url": "https://map.naver.com/p/search/%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4%EC%BB%A4%ED%94%BC%20%EC%88%98%ED%91%9C%EB%A1%9C6%EA%B8%B8",
+        "label": "Anthracite Coffee 한남점",
+        "url": "https://map.naver.com/p/search/%EC%95%A4%ED%8A%B8%EB%9F%AC%EC%82%AC%EC%9D%B4%ED%8A%B8%20%ED%95%9C%EB%82%A8%EC%A0%90",
         "category": "咖啡"
+      },
+      {
+        "label": "COMME des GARÇONS 한남",
+        "url": "https://map.naver.com/p/search/%EA%BC%BC%EB%8D%B0%EA%B0%80%EB%A5%B4%EC%86%A1%20%ED%95%9C%EB%82%A8",
+        "category": "服飾"
+      },
+      {
+        "label": "現代卡音樂圖書館",
+        "url": "https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C%20%EB%AE%A4%EC%A7%81%20%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC",
+        "category": "唱片・展覽"
       }
     ]
   },
@@ -310,6 +305,38 @@
     "hint": "下午移動到狎鷗亭與江南區逛街。",
     "notes": "",
     "mapLinks": []
+  },
+  {
+    "id": "2026-12-29-myeongdong",
+    "day": "2026-12-29",
+    "period": "上午",
+    "name": "明洞",
+    "region": "明洞",
+    "category": "Shopping",
+    "hint": "出發去機場前逛明洞：先到大使館換錢所換韓元，再逛 ILKW Seoul Showroom 和 ZEUS Glasses。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "大使館換錢所",
+        "url": "https://map.naver.com/p/search/%EB%8C%80%EC%82%AC%EA%B4%80%ED%99%98%EC%A0%84%EC%86%8C",
+        "category": "換錢所"
+      },
+      {
+        "label": "ILKW Seoul Showroom",
+        "url": "https://map.naver.com/p/entry/place/1478015536",
+        "category": "服飾選物"
+      },
+      {
+        "label": "ZEUS Glasses",
+        "url": "https://map.naver.com/p/entry/place/31506148",
+        "category": "眼鏡"
+      },
+      {
+        "label": "Cashmere Coffee",
+        "url": "https://map.naver.com/p/search/%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4%EC%BB%A4%ED%94%BC%20%EC%88%98%ED%91%9C%EB%A1%9C6%EA%B8%B8",
+        "category": "咖啡"
+      }
+    ]
   },
   {
     "id": "2026-12-29-br159",
