@@ -1,5 +1,5 @@
 // Suggested periods only; original dates, notes, and map links remain unchanged.
-export const periods = ["早餐", "上午", "中午・交通", "午餐", "下午", "晚餐"] as const;
+export const periods = ["早餐", "上午", "中午・交通", "中午", "午餐", "下午", "傍晚", "晚餐"] as const;
 type Period = typeof periods[number];
 export const dayPlan: Record<string, {period: Period; order: number; hint: string}> = {
  "stop-7": {period:"上午",order:1,hint:"抵達首爾；航班資訊請看原始備註。"},

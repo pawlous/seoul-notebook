@@ -134,72 +134,326 @@
     ]
   },
   {
-    "id": "2026-12-27-breakfast",
+    "id": "2026-12-27-papercrane",
     "day": "2026-12-27",
+    "time": "10:00",
     "period": "早餐",
-    "name": "早餐",
-    "region": "漢南洞",
+    "name": "早餐 · PaperCrane 乙支路本店",
+    "region": "乙支路",
     "category": "Cafe",
-    "hint": "兩個早餐選項：AVEK CHERI 和 sobb。",
+    "hint": "吃完早餐前往漢南洞，第一站是 MONOHA。",
     "notes": "",
     "mapLinks": [
       {
-        "label": "AVEK CHERI",
-        "url": "https://map.naver.com/p/entry/place/1250468705",
-        "category": "早午餐"
+        "label": "PaperCrane 페이퍼크레인",
+        "url": "https://map.naver.com/p/entry/place/2042441038",
+        "address": "중구 마른내로2길 14",
+        "hours": "07:30–21:00",
+        "category": "麵包・咖啡"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-monoha",
+    "day": "2026-12-27",
+    "time": "11:00",
+    "period": "上午",
+    "name": "MONOHA",
+    "region": "漢南洞",
+    "category": "Shopping",
+    "hint": "逛完搭計程車到 DEPOUND 漢南展示間，目的地選大使館路的門市。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "MONOHA 모노하 한남",
+        "url": "https://map.naver.com/p/entry/place/1944280101",
+        "address": "용산구 독서당로 36",
+        "hours": "11:00–19:30",
+        "category": "服飾選物"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-depound-amomento",
+    "day": "2026-12-27",
+    "time": "12:00",
+    "period": "中午",
+    "name": "DEPOUND、AMOMENTO",
+    "region": "漢南洞",
+    "category": "Shopping",
+    "hint": "先逛 DEPOUND，再走到 AMOMENTO 漢南店一樓。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "DEPOUND 드파운드 한남 쇼룸",
+        "url": "https://map.naver.com/p/entry/place/1188978374",
+        "address": "용산구 대사관로5길 14",
+        "hours": "12:00–20:00",
+        "category": "服飾"
       },
       {
-        "label": "sobb",
-        "url": "https://map.naver.com/p/entry/place/2088700077",
-        "category": "麵包・早午餐"
+        "label": "AMOMENTO 아모멘토 한남 스토어",
+        "url": "https://map.naver.com/p/entry/place/1736048049",
+        "address": "용산구 대사관로 25 1층",
+        "hours": "12:00–20:00",
+        "category": "服飾"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-le-sens",
+    "day": "2026-12-27",
+    "period": "中午",
+    "name": "Café Le Sens",
+    "region": "漢南洞",
+    "category": "Cafe",
+    "hint": "沿大使館路走到 Sounds Hannam，在一樓喝咖啡。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "Café Le Sens 카페 르상스",
+        "url": "https://map.naver.com/p/entry/place/1529139711",
+        "address": "용산구 대사관로 35 사운즈 한남 1층",
+        "hours": "10:00–22:00",
+        "category": "咖啡"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-elborn-open-yy",
+    "day": "2026-12-27",
+    "period": "中午",
+    "name": "ELBORN、OPEN YY",
+    "region": "漢南洞",
+    "category": "Shopping",
+    "hint": "逛完 OPEN YY 後看距離和體力，決定走路或搭計程車到 RAIVE。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "ELBORN 엘보른 한남 플래그십스토어",
+        "url": "https://map.naver.com/p/entry/place/1176365450",
+        "address": "용산구 대사관로11길 15",
+        "hours": "12:00 開店",
+        "category": "服飾"
+      },
+      {
+        "label": "OPEN YY 漢南旗艦店",
+        "url": "https://map.naver.com/p/entry/place/1216515125",
+        "address": "용산구 이태원로36길 16 1층",
+        "hours": "11:00–20:00",
+        "category": "服飾"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-raive-moia",
+    "day": "2026-12-27",
+    "time": "15:00",
+    "period": "下午",
+    "name": "RAIVE、MOIA",
+    "region": "漢南洞",
+    "category": "Shopping",
+    "hint": "從梨泰院路上的 RAIVE 旗艦店出發，再進巷子逛 MOIA。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "RAIVE 레이브 한남플래그십",
+        "url": "https://map.naver.com/p/entry/place/2068835190",
+        "address": "용산구 이태원로 237 1층",
+        "hours": "11:00–20:00",
+        "category": "服飾"
+      },
+      {
+        "label": "MOIA",
+        "url": "https://map.naver.com/p/entry/place/1373448441",
+        "address": "용산구 이태원로54길 48 1층",
+        "hours": "11:00–19:00",
+        "category": "服飾"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-itaewon-coffee",
+    "day": "2026-12-27",
+    "period": "下午",
+    "name": "MTL 或 Maxim Plant",
+    "region": "漢南洞",
+    "category": "Cafe",
+    "hint": "兩間咖啡店擇一。Anthracite 漢南店已歇業，原址現為 On。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "MTL 한남",
+        "url": "https://map.naver.com/p/entry/place/36648938",
+        "address": "용산구 이태원로49길 24 1층",
+        "hours": "08:30–21:30",
+        "category": "咖啡"
+      },
+      {
+        "label": "Maxim Plant 맥심플랜트",
+        "url": "https://map.naver.com/p/entry/place/1057800745",
+        "address": "용산구 이태원로 250",
+        "hours": "09:00–21:00",
+        "category": "咖啡"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-sienne",
+    "day": "2026-12-27",
+    "period": "下午",
+    "name": "SIENNE",
+    "region": "漢南洞",
+    "category": "Shopping",
+    "hint": "漢南店在巷子裡，週日 18:30 打烊。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "SIENNE 시엔느 한남부티크",
+        "url": "https://map.naver.com/p/entry/place/1685599921",
+        "address": "용산구 한남대로27길 36-63 1층",
+        "hours": "11:00–18:30",
+        "category": "服飾"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-milestone-gml",
+    "day": "2026-12-27",
+    "period": "下午",
+    "name": "Milestone 或 GML",
+    "region": "漢南洞",
+    "category": "Cafe",
+    "hint": "兩間在同一條巷子，挑一間休息。喝完咖啡搭計程車到 RECTO。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "Milestone 마일스톤 커피 한남점",
+        "url": "https://map.naver.com/p/entry/place/1030067652",
+        "address": "용산구 한남대로27가길 26 1층",
+        "hours": "10:00–20:30",
+        "category": "咖啡"
+      },
+      {
+        "label": "GML 지엠엘 한남",
+        "url": "https://map.naver.com/p/entry/place/1853021800",
+        "address": "용산구 한남대로27가길 22 3층",
+        "hours": "09:00–22:00",
+        "category": "咖啡"
       }
     ]
   },
   {
     "id": "2026-12-27-hannam",
     "day": "2026-12-27",
-    "period": "上午",
-    "name": "漢南洞",
+    "time": "17:00",
+    "period": "傍晚",
+    "name": "RECTO、NOTHING WRITTEN、VERSO",
     "region": "漢南洞",
     "category": "Shopping",
-    "hint": "逛 LE17SEPTEMBRE 和 RECTO。",
+    "hint": "三間都在漢南大路 40 街，從 8 號開始，沿路逛到 57 號。",
     "notes": "",
     "mapLinks": [
       {
-        "label": "LE17SEPTEMBRE",
-        "url": "https://map.naver.com/p/entry/place/2067565809",
-        "category": "服飾"
-      },
-      {
-        "label": "RECTO",
+        "label": "RECTO 렉토",
         "url": "https://map.naver.com/p/entry/place/1381177145",
+        "address": "용산구 한남대로40길 8",
+        "hours": "11:00–20:00",
         "category": "服飾"
       },
       {
-        "label": "Sanctum 생텀",
-        "url": "https://map.naver.com/p/search/%EC%83%9D%ED%85%80%20%ED%95%9C%EB%82%A8",
-        "category": "選物店"
+        "label": "NOTHING WRITTEN & Cafe Corner",
+        "url": "https://map.naver.com/p/entry/place/1160265284",
+        "address": "용산구 한남대로40길 14-5",
+        "hours": "11:00–20:00",
+        "category": "服飾・咖啡"
       },
       {
-        "label": "GML seoul",
-        "url": "https://map.naver.com/p/search/GML%20%ED%95%9C%EB%82%A8%EB%8C%80%EB%A1%9C27%EA%B0%80%EA%B8%B8",
-        "category": "咖啡"
+        "label": "VERSO",
+        "url": "https://map.naver.com/p/entry/place/1669366112",
+        "address": "용산구 한남대로40길 57",
+        "hours": "11:00–20:00",
+        "category": "服飾"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-breakfast",
+    "day": "2026-12-27",
+    "period": "備選",
+    "name": "早餐 · AVEK CHERI 或 sobb",
+    "region": "漢南洞・梨泰院",
+    "category": "Cafe",
+    "hint": "如果想直接到漢南洞附近吃早餐，可以改選這兩間。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "AVEK CHERI 아벡쉐리",
+        "url": "https://map.naver.com/p/entry/place/1250468705",
+        "address": "용산구 이태원로 247 1, 2층",
+        "category": "早午餐"
+      },
+      {
+        "label": "sobb 소브",
+        "url": "https://map.naver.com/p/entry/place/2088700077",
+        "address": "용산구 이태원로27길 101",
+        "hours": "08:00–22:00",
+        "category": "麵包・早午餐"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-le17septembre",
+    "day": "2026-12-27",
+    "period": "備選",
+    "name": "LE17SEPTEMBRE",
+    "region": "漢南洞",
+    "category": "Shopping",
+    "hint": "中午逛 ELBORN 時可以順路去。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "LE17SEPTEMBRE 르셉템버 한남점",
+        "url": "https://map.naver.com/p/entry/place/2067565809",
+        "address": "용산구 대사관로11길 8-15 1층",
+        "category": "服飾"
       }
     ]
   },
   {
     "id": "2026-12-27-unpage",
     "day": "2026-12-27",
-    "period": "下午",
+    "period": "備選",
     "name": "Unpage 언페이지",
     "region": "漢南洞",
     "category": "Cafe",
-    "hint": "到 Unpage 喝咖啡。",
+    "hint": "和 Milestone、GML 在同一條巷子，也可以來這裡喝咖啡。",
     "notes": "",
     "mapLinks": [
       {
         "label": "Unpage 언페이지",
         "url": "https://map.naver.com/p/entry/place/2053576180",
+        "address": "용산구 한남대로27가길 13 2층",
+        "hours": "11:00–18:00",
+        "category": "咖啡"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-sanctum",
+    "day": "2026-12-27",
+    "period": "備選",
+    "name": "Sanctum 생텀",
+    "region": "漢南洞",
+    "category": "Cafe",
+    "hint": "週日中午開始營業，最後點餐時間為 18:30。",
+    "notes": "",
+    "mapLinks": [
+      {
+        "label": "Sanctum 생텀",
+        "url": "https://map.naver.com/p/entry/place/1026191970",
+        "address": "용산구 한남대로21길 20 한강리제일빌딩 1층",
+        "hours": "12:00–19:00",
         "category": "咖啡"
       }
     ]

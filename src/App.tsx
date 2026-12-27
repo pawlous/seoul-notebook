@@ -109,10 +109,14 @@ function Home({user}:{user:User|null}){
                              <>
                                <span className="map-provider">Naver Map</span>
                                <ul className="map-links">
-                                 {item.mapLinks.map(({ label, url, category }) => (
+                                 {item.mapLinks.map(({ label, url, category, address, hours }) => (
                                    <li key={url}>
                                      <a className="map-link" href={url} target="_blank" rel="noopener noreferrer" aria-label={`${category ? `${category}：` : ""}${label}（Naver Map）`}>
-                                       <MapPin size={14} strokeWidth={1.75} aria-hidden="true"/>{category && <span className="map-category" aria-hidden="true">{category}</span>}{label}
+                                       <MapPin size={14} strokeWidth={1.75} aria-hidden="true"/>{category && <span className="map-category" aria-hidden="true">{category}</span>}
+                                       <span>{label}
+                                         {address && <span className="map-address" lang="ko">{address}</span>}
+                                         {hours && <span className="map-hours">營業時間 {hours}</span>}
+                                       </span>
                                      </a>
                                    </li>
                                  ))}

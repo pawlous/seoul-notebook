@@ -438,6 +438,11 @@ textarea:focus { outline: 2px solid var(--blue); outline-offset: 2px; }
   letter-spacing: .04em;
   color: var(--muted-ink);
 }
+.map-links:has(.map-address) { display: block; width: 100%; }
+.map-links:has(.map-address) li + li { border-top: 1px dashed var(--line-soft); }
+.map-link:has(.map-address) { align-items: flex-start; padding: 8px 0; }
+.map-link:has(.map-address) svg { margin-top: 4px; }
+.map-address, .map-hours { display: block; color: var(--muted-ink); font-size: 13px; font-weight: 400; }
 .map-link:hover { text-decoration: underline; }
 .no-map { font-size: 12px; letter-spacing: .06em; color: var(--muted-ink); }
 
